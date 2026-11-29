@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "ok": true,
-  "fetchedAt": "2026-11-28T16:49:03.914Z",
+  "fetchedAt": "2026-11-29T01:12:29.666Z",
   "channel": {
     "id": "UCdnf6zMzSdZuvUxS-CS2REQ",
     "title": "erikaさんはぬいちゅーばぁ",
@@ -10,11 +10,29 @@
     "statistics": {
       "subscriberCount": 30,
       "hiddenSubscriberCount": false,
-      "viewCount": 8472,
-      "videoCount": 33
+      "viewCount": 8501,
+      "videoCount": 34
     }
   },
   "videos": [
+    {
+      "id": "EWkh6tnyaEw",
+      "title": "【人間えりかさん】ニューデイズのマシュマロクリームサンド",
+      "description": "のびるマシュマロってたのしい。",
+      "publishedAt": "2026-11-28T22:14:36Z",
+      "url": "https://www.youtube.com/watch?v=EWkh6tnyaEw",
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/EWkh6tnyaEw/maxresdefault.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "localThumbnail": {
+        "url": "assets/home-city/youtube-thumb-EWkh6tnyaEw-8ea5dd367a23db7f.webp",
+        "width": 640,
+        "height": 360,
+        "sha256": "8ea5dd367a23db7fd9cccece8a880bf75e3757e8ae4ded7c43cba00ad9759f20"
+      }
+    },
     {
       "id": "8qFllg1cu9Q",
       "title": "【くら寿司】食レポ練習！",
@@ -103,24 +121,6 @@
         "width": 640,
         "height": 360,
         "sha256": "022d3fa08346307c7eb744c3e870e2a08c6619272df821f178038dfabb6fcf34"
-      }
-    },
-    {
-      "id": "eA9TRTuAcgI",
-      "title": "【ぬいlog】無計画な大阪観光【のんびり楽しい旅】",
-      "description": "全力で満喫するために、記録残すつもりなかったんだけど…気づいたら楽しくって動画を撮ってた。ので、それを切ったりつなげたりしたよ。\n\n[１日目]お友達とN響×ポケモンのオケコン、新世界\n[２日目]大阪港・新大阪らへんをぷらぷら\n\n\n\n\n\n\n\n▼訪れた場所(訪問順)\nホテル新大阪/FLINDERS LANE(フリンダースレーン)/ザ・シンフォニーホール/新世界串かつ 八重勝/串かつだるまジャンジャン店/スマートボールニュースター/スーパーナショナル築港店/喫茶ロマン/海遊館/たこ焼十八番西中島本店/スーパー玉出淀川/りくろーおじさんの店JR新大阪駅中央口/りくろーおじさんの店新幹線改札内店\n\n▼BGM\nDOVA-SYNDROMEから２曲使用させていただきました。\n作曲者様、運営者様、ありがとうございます。\n\n▼フォント\nけいなんポップ体JP修正版\nYDWあおさぎ\nboothからダウンロードさせていただきました。\n製作者様、関係者様、ありがとうございます。\n\n・ご都合の悪い点など、何かございましたらメールかXのDMでご連絡くださいませ。\n\n▼使用した機器やソフトなど\niPhone 16 Pro/iPad(めっちゃ古い)/Kodak Charmera MILLENNIUM\nダビンチリゾルブ/プロクリエイト\n\n▼出演\n犬タロー/ウソッキーちゃん/どこむいとる/えりぬい/人間えりか(手足)\n\n▼special Thanks\nコンサートに誘ってくれた【モクロートレーナー】\n案内と運転をしてくれた【トリトドントレーナー】\nマダコとユキちゃんの居所を教えてくれた【海遊館スタッフさん】\n太平洋水槽のお食事タイムで場所を分けてくれた【海外のファミリー】\n迂回経路を考えてくれた【駅員さん】\n誕プレでCharmeraをくれた【AちゃんRちゃん】\n\n\n全部が全部、私を活かしているんだな。\nチーズケーキも…全部ひとりで食べちゃったな…。",
-      "publishedAt": "2026-08-27T12:44:53Z",
-      "url": "https://www.youtube.com/watch?v=eA9TRTuAcgI",
-      "thumbnail": {
-        "url": "https://i.ytimg.com/vi/eA9TRTuAcgI/maxresdefault.jpg",
-        "width": 1280,
-        "height": 720
-      },
-      "localThumbnail": {
-        "url": "assets/home-city/youtube-thumb-eA9TRTuAcgI-319732850841d139.webp",
-        "width": 640,
-        "height": 360,
-        "sha256": "319732850841d1395b9d17de457338ab2f098fbc253fd6d8800819876752ebac"
       }
     }
   ]
