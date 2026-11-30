@@ -195,7 +195,7 @@
       },
       "assets/home-city/note-thumb-1.png": {
         "previous": "d9a1624977b13d4a88a78f4e86e768b798a979f00b605fe617601bf50188409b",
-        "accepted": "2928d2b039f272436ab0a9531fc3af17c0421c3dbe6aea5d4ad4f8493ca84eff"
+        "accepted": "1996edbf79b27ac29f459a5291aca4a520cf847a58768a6daf4cb7d7f43f199e"
       },
       "assets/home-city/suzuri-latest.json": {
         "previous": "f6fa7c67f9ade99fc816008540f7088f890bc9441e703177a2b1b20394d75b34",
@@ -227,27 +227,27 @@
       },
       "assets/home-city/note-thumb-2.png": {
         "previous": "ba1db7d944dc2bd391acd66ba9ef7a267706078cecf28e7d46c8ada31e7c1c96",
-        "accepted": "291a9d8ff460ad0ff1e6cb24b757faa4893d21a92cb9a9740500d228e5e06fa5",
+        "accepted": "b7aa82d58f6391b684ba60d0145d2b529409d311d9c58c6feff550eaaf80ae70",
         "reason": "Exact bytes from validated note image processing; preserve original baseline history."
       },
       "assets/home-city/note-thumb-3.png": {
         "previous": "8ae2871511a7a3548c7a9f0d04423df65b337b2759246ec2593ffbda34084245",
-        "accepted": "0d79397ccc950242e5eb3716ce019c0c175ebdff590080c4fff735b6c5eb3c7f",
+        "accepted": "7267160ab929356f5eb2420cae4021bac73c51b073e64a93a5b53bff06b0f535",
         "reason": "Exact bytes from validated note image processing; preserve original baseline history."
       },
       "assets/home-city/note-thumb-4.png": {
         "previous": "5fa2b36756aa6cebe341276479361307d3756adda3b35a8e8fdddf00f7f02fe9",
-        "accepted": "f6f9dca4ab338df90c0ad4ca2872341173af379f68a82141f228cf011ae525ec",
+        "accepted": "82438816775ba5a72439d36340a8d1ad59cd3c46a02d543cebe3d64bfc6c4010",
         "reason": "Exact bytes from validated note image processing; preserve original baseline history."
       },
       "assets/home-city/note-thumb-5.png": {
         "previous": "206bdbcebb91bbfb61482b43397538d55be7f9305dc8f74692de865d090c6d7d",
-        "accepted": "d3f8ff5f2494b4c40b1efd08cdabe590820c0aebaf84e742bc45e9a832ac483a",
+        "accepted": "1c82fa41a1369f592a7da80a26f3f6bf9add92e175020ea385c6d71e54e86b29",
         "reason": "Exact bytes from validated note image processing; preserve original baseline history."
       },
       "assets/home-city/note-thumb-6.png": {
         "previous": "9d30b30ef2b637705eeb9974475818b94045f597a7eee99bfd6c28bf2e291931",
-        "accepted": "a57655316073e9e2830643cb347a18643702cecc43dd1b4d4c82ec1aec04383f",
+        "accepted": "f039a04429ba68ad952f48da904029d324d9729097303f553ffc8219af654776",
         "reason": "Exact bytes from validated note image processing; preserve original baseline history."
       }
     },
